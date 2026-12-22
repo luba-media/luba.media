@@ -3,80 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luba Media</title>
+<title>Luba Media: digital media and apps, made in Madrid</title>
 <meta name="description" content="Luba Media, S.L. is a digital media and technology company based in Madrid, Spain. We build and publish consumer apps.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a5f'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EL%3C/text%3E%3C/svg%3E">
-<style>
-  :root {
-    --bg: #ffffff; --fg: #18202b; --muted: #5b6675; --line: #e3e7ec; --accent: #1f3a5f; --card: #f6f8fa;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0f141a; --fg: #e8edf2; --muted: #9aa6b4; --line: #26303b; --accent: #8db4e6; --card: #151c24; }
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
-  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-  header { border-bottom: 1px solid var(--line); }
-  header .wrap { display: flex; align-items: center; gap: 12px; height: 72px; }
-  .mark { width: 36px; height: 36px; border-radius: 9px; background: var(--accent); color: var(--bg); display: grid; place-items: center;
-          font-weight: 700; font-size: 20px; }
-  .name { font-weight: 700; font-size: 20px; letter-spacing: .2px; }
-  main section { padding: 40px 0; border-bottom: 1px solid var(--line); }
-  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
-  h2 { font-size: 20px; margin: 0 0 12px; }
-  p { margin: 0 0 12px; }
-  .lead { font-size: 19px; color: var(--muted); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
-  .card strong { font-size: 18px; }
-  a { color: var(--accent); }
-  dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0; }
-  dt { color: var(--muted); }
-  dd { margin: 0; }
-  footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
-  @media (max-width: 520px) { h1 { font-size: 28px; } dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 8px; } }
-</style>
+<link rel="canonical" href="https://luba.media/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#12233d">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luba Media">
+<meta property="og:title" content="Luba Media: digital media and apps, made in Madrid">
+<meta property="og:description" content="A digital media and technology company based in Madrid, Spain. We build and publish consumer apps.">
+<meta property="og:url" content="https://luba.media/">
+<meta property="og:image" content="https://luba.media/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Madrid rooftops at dusk with the words Digital media and apps, made in Madrid">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibarra-real-nova.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<header>
-  <div class="wrap"><div class="mark" aria-hidden="true">L</div><div class="name">Luba Media</div></div>
-</header>
-<main class="wrap">
-  <section>
-    <h1>Digital media and apps, made in Madrid</h1>
-    <p class="lead">Luba Media is a digital media and technology company based in Madrid, Spain. We build and publish consumer apps.</p>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+  <div class="sky" aria-hidden="true">
+    <img src="/assets/img/madrid-dusk-1672.webp" width="1672" height="941" alt="" fetchpriority="high">
+    <canvas></canvas>
+  </div>
+  <header class="wrap top">
+    <a href="/"><img src="/assets/logo-white.svg" width="218" height="44" alt="Luba Media"></a>
+    <nav aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a class="wide" href="#company">Company</a>
+      <a href="#contact">Contact</a>
+      <a href="#legal">Legal<span class="wide"> notice</span></a>
+    </nav>
+  </header>
+  <div class="wrap hero-text">
+    <h1>Digital media and apps, <br class="wide">made in Madrid</h1>
+    <p>Luba Media is a digital media and technology company based in Madrid, Spain. We build and publish consumer apps.</p>
+    <div class="actions"><a class="btn" href="#apps">See our apps</a><a href="#contact">Contact us</a></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="wrap section" id="apps">
+    <h2>Our apps</h2>
+
+    <article class="app">
+      <figure>
+        <div class="pic"><svg id="roundabout" viewBox="-420 -330 840 660" role="img" aria-label="Illustration of a two-lane roundabout seen from above, with cars driving around it">
+<rect x="-420" y="-330" width="840" height="660" fill="#1d4650"/>
+<g transform="rotate(-14) scale(1.08)">
+<g fill="#8fa3bd"><rect x="-70" y="180" width="140" height="480" transform="rotate(0)"/><rect x="-70" y="180" width="140" height="480" transform="rotate(90)"/><rect x="-70" y="180" width="140" height="480" transform="rotate(180)"/><rect x="-70" y="180" width="140" height="480" transform="rotate(270)"/><circle r="236"/></g>
+<g fill="#33445f"><rect x="-64" y="180" width="128" height="480" transform="rotate(0)"/><rect x="-64" y="180" width="128" height="480" transform="rotate(90)"/><rect x="-64" y="180" width="128" height="480" transform="rotate(180)"/><rect x="-64" y="180" width="128" height="480" transform="rotate(270)"/><circle r="230"/></g>
+<g transform="rotate(0)"><path d="M0 344V640" stroke="#dfe7f2" stroke-width="2.5"/><path d="M32 344V640M-32 344V640" stroke="#dfe7f2" stroke-width="2" stroke-dasharray="14 16" opacity=".6"/><g fill="#dfe7f2"><path d="M10 250l7 -13h-14z"/><path d="M25 250l7 -13h-14z"/><path d="M40 250l7 -13h-14z"/><path d="M55 250l7 -13h-14z"/><g opacity=".85"><rect x="-59" y="296" width="8" height="34"/><rect x="-44" y="296" width="8" height="34"/><rect x="-29" y="296" width="8" height="34"/><rect x="-14" y="296" width="8" height="34"/><rect x="1" y="296" width="8" height="34"/><rect x="16" y="296" width="8" height="34"/><rect x="31" y="296" width="8" height="34"/><rect x="46" y="296" width="8" height="34"/></g></g></g><g transform="rotate(90)"><path d="M0 344V640" stroke="#dfe7f2" stroke-width="2.5"/><path d="M32 344V640M-32 344V640" stroke="#dfe7f2" stroke-width="2" stroke-dasharray="14 16" opacity=".6"/><g fill="#dfe7f2"><path d="M10 250l7 -13h-14z"/><path d="M25 250l7 -13h-14z"/><path d="M40 250l7 -13h-14z"/><path d="M55 250l7 -13h-14z"/><g opacity=".85"><rect x="-59" y="296" width="8" height="34"/><rect x="-44" y="296" width="8" height="34"/><rect x="-29" y="296" width="8" height="34"/><rect x="-14" y="296" width="8" height="34"/><rect x="1" y="296" width="8" height="34"/><rect x="16" y="296" width="8" height="34"/><rect x="31" y="296" width="8" height="34"/><rect x="46" y="296" width="8" height="34"/></g></g></g><g transform="rotate(180)"><path d="M0 344V640" stroke="#dfe7f2" stroke-width="2.5"/><path d="M32 344V640M-32 344V640" stroke="#dfe7f2" stroke-width="2" stroke-dasharray="14 16" opacity=".6"/><g fill="#dfe7f2"><path d="M10 250l7 -13h-14z"/><path d="M25 250l7 -13h-14z"/><path d="M40 250l7 -13h-14z"/><path d="M55 250l7 -13h-14z"/><g opacity=".85"><rect x="-59" y="296" width="8" height="34"/><rect x="-44" y="296" width="8" height="34"/><rect x="-29" y="296" width="8" height="34"/><rect x="-14" y="296" width="8" height="34"/><rect x="1" y="296" width="8" height="34"/><rect x="16" y="296" width="8" height="34"/><rect x="31" y="296" width="8" height="34"/><rect x="46" y="296" width="8" height="34"/></g></g></g><g transform="rotate(270)"><path d="M0 344V640" stroke="#dfe7f2" stroke-width="2.5"/><path d="M32 344V640M-32 344V640" stroke="#dfe7f2" stroke-width="2" stroke-dasharray="14 16" opacity=".6"/><g fill="#dfe7f2"><path d="M10 250l7 -13h-14z"/><path d="M25 250l7 -13h-14z"/><path d="M40 250l7 -13h-14z"/><path d="M55 250l7 -13h-14z"/><g opacity=".85"><rect x="-59" y="296" width="8" height="34"/><rect x="-44" y="296" width="8" height="34"/><rect x="-29" y="296" width="8" height="34"/><rect x="-14" y="296" width="8" height="34"/><rect x="1" y="296" width="8" height="34"/><rect x="16" y="296" width="8" height="34"/><rect x="31" y="296" width="8" height="34"/><rect x="46" y="296" width="8" height="34"/></g></g></g>
+<circle r="190" fill="none" stroke="#dfe7f2" stroke-width="2" stroke-dasharray="16 18" opacity=".6"/>
+<circle r="150" fill="#8fa3bd"/><circle r="144" fill="#24535a"/><circle r="58" fill="#8fa3bd"/><circle r="53" fill="#2b5f8c"/><circle r="36" fill="none" stroke="#9cc4e4" stroke-width="1.5" opacity=".6"/><circle r="18" fill="none" stroke="#9cc4e4" stroke-width="1.5" opacity=".8"/><circle r="5" fill="#fff"/>
+<circle cx="95" cy="5" r="13" fill="#0b1729" opacity=".3"/><circle cx="92" cy="0" r="13" fill="#2f6a5c"/><circle cx="89" cy="-4" r="7" fill="#418371"/><circle cx="73" cy="64" r="15" fill="#0b1729" opacity=".3"/><circle cx="70" cy="59" r="15" fill="#2f6a5c"/><circle cx="67" cy="55" r="8" fill="#418371"/><circle cx="19" cy="96" r="17" fill="#0b1729" opacity=".3"/><circle cx="16" cy="91" r="17" fill="#2f6a5c"/><circle cx="12" cy="86" r="9" fill="#418371"/><circle cx="-43" cy="85" r="13" fill="#0b1729" opacity=".3"/><circle cx="-46" cy="80" r="13" fill="#2f6a5c"/><circle cx="-49" cy="76" r="7" fill="#418371"/><circle cx="-83" cy="36" r="15" fill="#0b1729" opacity=".3"/><circle cx="-86" cy="31" r="15" fill="#2f6a5c"/><circle cx="-90" cy="27" r="8" fill="#418371"/><circle cx="-83" cy="-26" r="17" fill="#0b1729" opacity=".3"/><circle cx="-86" cy="-31" r="17" fill="#2f6a5c"/><circle cx="-91" cy="-37" r="9" fill="#418371"/><circle cx="-43" cy="-75" r="13" fill="#0b1729" opacity=".3"/><circle cx="-46" cy="-80" r="13" fill="#2f6a5c"/><circle cx="-49" cy="-84" r="7" fill="#418371"/><circle cx="19" cy="-86" r="15" fill="#0b1729" opacity=".3"/><circle cx="16" cy="-91" r="15" fill="#2f6a5c"/><circle cx="12" cy="-95" r="8" fill="#418371"/><circle cx="73" cy="-54" r="17" fill="#0b1729" opacity=".3"/><circle cx="70" cy="-59" r="17" fill="#2f6a5c"/><circle cx="66" cy="-64" r="9" fill="#418371"/><circle cx="273" cy="187" r="18" fill="#0b1729" opacity=".3"/><circle cx="270" cy="182" r="18" fill="#2f6a5c"/><circle cx="266" cy="177" r="10" fill="#418371"/><circle cx="382" cy="158" r="17" fill="#0b1729" opacity=".3"/><circle cx="379" cy="153" r="17" fill="#2f6a5c"/><circle cx="375" cy="148" r="9" fill="#418371"/><circle cx="367" cy="219" r="12" fill="#0b1729" opacity=".3"/><circle cx="364" cy="214" r="12" fill="#2f6a5c"/><circle cx="361" cy="210" r="7" fill="#418371"/><circle cx="152" cy="332" r="18" fill="#0b1729" opacity=".3"/><circle cx="149" cy="327" r="18" fill="#2f6a5c"/><circle cx="144" cy="322" r="10" fill="#418371"/><circle cx="154" cy="392" r="18" fill="#0b1729" opacity=".3"/><circle cx="151" cy="387" r="18" fill="#2f6a5c"/><circle cx="146" cy="382" r="10" fill="#418371"/><circle cx="430" cy="141" r="18" fill="#0b1729" opacity=".3"/><circle cx="427" cy="136" r="18" fill="#2f6a5c"/><circle cx="422" cy="131" r="10" fill="#418371"/><circle cx="176" cy="258" r="18" fill="#0b1729" opacity=".3"/><circle cx="173" cy="253" r="18" fill="#2f6a5c"/><circle cx="168" cy="248" r="10" fill="#418371"/><circle cx="265" cy="396" r="14" fill="#0b1729" opacity=".3"/><circle cx="262" cy="391" r="14" fill="#2f6a5c"/><circle cx="258" cy="387" r="8" fill="#418371"/><circle cx="-154" cy="402" r="15" fill="#0b1729" opacity=".3"/><circle cx="-157" cy="397" r="15" fill="#2f6a5c"/><circle cx="-161" cy="392" r="8" fill="#418371"/><circle cx="-292" cy="159" r="20" fill="#0b1729" opacity=".3"/><circle cx="-295" cy="154" r="20" fill="#2f6a5c"/><circle cx="-300" cy="148" r="11" fill="#418371"/><circle cx="-356" cy="382" r="18" fill="#0b1729" opacity=".3"/><circle cx="-359" cy="377" r="18" fill="#2f6a5c"/><circle cx="-364" cy="372" r="10" fill="#418371"/><circle cx="-262" cy="348" r="19" fill="#0b1729" opacity=".3"/><circle cx="-265" cy="343" r="19" fill="#2f6a5c"/><circle cx="-270" cy="337" r="10" fill="#418371"/><circle cx="-287" cy="263" r="15" fill="#0b1729" opacity=".3"/><circle cx="-290" cy="258" r="15" fill="#2f6a5c"/><circle cx="-294" cy="254" r="8" fill="#418371"/><circle cx="-194" cy="234" r="13" fill="#0b1729" opacity=".3"/><circle cx="-197" cy="229" r="13" fill="#2f6a5c"/><circle cx="-200" cy="225" r="7" fill="#418371"/><circle cx="-396" cy="263" r="20" fill="#0b1729" opacity=".3"/><circle cx="-399" cy="258" r="20" fill="#2f6a5c"/><circle cx="-404" cy="252" r="11" fill="#418371"/><circle cx="-413" cy="147" r="13" fill="#0b1729" opacity=".3"/><circle cx="-416" cy="142" r="13" fill="#2f6a5c"/><circle cx="-419" cy="138" r="7" fill="#418371"/><circle cx="370" cy="-314" r="14" fill="#0b1729" opacity=".3"/><circle cx="367" cy="-319" r="14" fill="#2f6a5c"/><circle cx="364" cy="-323" r="8" fill="#418371"/><circle cx="283" cy="-177" r="19" fill="#0b1729" opacity=".3"/><circle cx="280" cy="-182" r="19" fill="#2f6a5c"/><circle cx="275" cy="-188" r="10" fill="#418371"/><circle cx="323" cy="-120" r="13" fill="#0b1729" opacity=".3"/><circle cx="320" cy="-125" r="13" fill="#2f6a5c"/><circle cx="317" cy="-129" r="7" fill="#418371"/><circle cx="393" cy="-393" r="17" fill="#0b1729" opacity=".3"/><circle cx="390" cy="-398" r="17" fill="#2f6a5c"/><circle cx="386" cy="-403" r="9" fill="#418371"/><circle cx="282" cy="-279" r="19" fill="#0b1729" opacity=".3"/><circle cx="279" cy="-284" r="19" fill="#2f6a5c"/><circle cx="274" cy="-290" r="10" fill="#418371"/><circle cx="246" cy="-342" r="13" fill="#0b1729" opacity=".3"/><circle cx="243" cy="-347" r="13" fill="#2f6a5c"/><circle cx="240" cy="-351" r="7" fill="#418371"/><circle cx="139" cy="-258" r="19" fill="#0b1729" opacity=".3"/><circle cx="136" cy="-263" r="19" fill="#2f6a5c"/><circle cx="131" cy="-269" r="10" fill="#418371"/><circle cx="219" cy="-247" r="14" fill="#0b1729" opacity=".3"/><circle cx="216" cy="-252" r="14" fill="#2f6a5c"/><circle cx="212" cy="-256" r="8" fill="#418371"/><circle cx="-228" cy="-303" r="18" fill="#0b1729" opacity=".3"/><circle cx="-231" cy="-308" r="18" fill="#2f6a5c"/><circle cx="-236" cy="-313" r="10" fill="#418371"/><circle cx="-356" cy="-141" r="14" fill="#0b1729" opacity=".3"/><circle cx="-359" cy="-146" r="14" fill="#2f6a5c"/><circle cx="-362" cy="-150" r="8" fill="#418371"/><circle cx="-331" cy="-305" r="20" fill="#0b1729" opacity=".3"/><circle cx="-334" cy="-310" r="20" fill="#2f6a5c"/><circle cx="-339" cy="-316" r="11" fill="#418371"/><circle cx="-244" cy="-170" r="18" fill="#0b1729" opacity=".3"/><circle cx="-247" cy="-175" r="18" fill="#2f6a5c"/><circle cx="-252" cy="-180" r="10" fill="#418371"/><circle cx="-383" cy="-242" r="18" fill="#0b1729" opacity=".3"/><circle cx="-386" cy="-247" r="18" fill="#2f6a5c"/><circle cx="-390" cy="-252" r="10" fill="#418371"/><circle cx="-179" cy="-218" r="15" fill="#0b1729" opacity=".3"/><circle cx="-182" cy="-223" r="15" fill="#2f6a5c"/><circle cx="-186" cy="-228" r="8" fill="#418371"/><circle cx="-108" cy="-348" r="14" fill="#0b1729" opacity=".3"/><circle cx="-111" cy="-353" r="14" fill="#2f6a5c"/><circle cx="-114" cy="-357" r="8" fill="#418371"/><circle cx="-236" cy="-244" r="12" fill="#0b1729" opacity=".3"/><circle cx="-239" cy="-249" r="12" fill="#2f6a5c"/><circle cx="-242" cy="-253" r="7" fill="#418371"/>
+<path id="route" d="M48 520V252C48 222 70 202 105 182A210 210 0 1 0 -182 -105C-197 -79 -215 -48 -250 -48H-640" fill="none"/>
+<path id="trail" d="M48 520V252C48 222 70 202 105 182A210 210 0 1 0 -182 -105C-197 -79 -215 -48 -250 -48H-640" fill="none" stroke="#f4ad78" stroke-width="4" stroke-linecap="butt" opacity=".9" stroke-dasharray="640 4000"/>
+<g  transform="translate(272 -48) rotate(180)"><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#0b1729" opacity=".35" transform="translate(2 3)"/><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#c9d5e4"/><path d="M3 -8h4.5q4 8 0 16H3q2-8 0-16zM-13 -7.5h4q-1.6 7.5 0 15h-4q-2.5-7.5 0-15z" fill="#12233d" opacity=".85"/></g><g  transform="translate(-272 16)"><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#0b1729" opacity=".35" transform="translate(2 3)"/><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#8fb0d6"/><path d="M3 -8h4.5q4 8 0 16H3q2-8 0-16zM-13 -7.5h4q-1.6 7.5 0 15h-4q-2.5-7.5 0-15z" fill="#12233d" opacity=".85"/></g>
+<g data-ring="20" transform="rotate(20) translate(170 0) rotate(-90)"><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#0b1729" opacity=".35" transform="translate(2 3)"/><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#ffffff"/><path d="M3 -8h4.5q4 8 0 16H3q2-8 0-16zM-13 -7.5h4q-1.6 7.5 0 15h-4q-2.5-7.5 0-15z" fill="#12233d" opacity=".85"/></g><g data-ring="175" transform="rotate(175) translate(170 0) rotate(-90)"><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#0b1729" opacity=".35" transform="translate(2 3)"/><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#6f93bf"/><path d="M3 -8h4.5q4 8 0 16H3q2-8 0-16zM-13 -7.5h4q-1.6 7.5 0 15h-4q-2.5-7.5 0-15z" fill="#12233d" opacity=".85"/></g>
+<g data-route="180" transform="rotate(180) translate(150 -147) rotate(-135)"><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#0b1729" opacity=".35" transform="translate(2 3)"/><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#e4ebf4"/><path d="M3 -8h4.5q4 8 0 16H3q2-8 0-16zM-13 -7.5h4q-1.6 7.5 0 15h-4q-2.5-7.5 0-15z" fill="#12233d" opacity=".85"/></g><g data-route="0" transform="translate(150 -147) rotate(-135)"><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#0b1729" opacity=".35" transform="translate(2 3)"/><rect x="-20" y="-10.5" width="40" height="21" rx="6.5" fill="#f4ad78"/><path d="M3 -8h4.5q4 8 0 16H3q2-8 0-16zM-13 -7.5h4q-1.6 7.5 0 15h-4q-2.5-7.5 0-15z" fill="#12233d" opacity=".85"/></g>
+</g></svg></div>
+        <figcaption>Illustration, not a screenshot of the app.</figcaption>
+      </figure>
+      <div>
+        <h3>Glorieta</h3>
+        <p>A simulator for the Spanish practical driving test (permiso B). You practise a real roundabout in 3D, the Glorieta Este in Móstoles, and you make the decisions.</p>
+        <ul class="points">
+          <li>Every mistake is replayed from above with its fault grade</li>
+          <li>You finish with an exam sheet: Apto or No apto</li>
+          <li>No account, no advertising, and it works without internet</li>
+        </ul>
+        <p class="fine">The app is in Spanish. Glorieta is an independent app. It is not affiliated with, sponsored or approved by the DGT.</p>
+        <div class="links"><a href="/glorieta/support/">Help</a><a href="/glorieta/es/support/" lang="es" hreflang="es">Ayuda</a><a href="/glorieta/privacy/">Privacy policy</a></div>
+      </div>
+    </article>
+
+    <article class="app flip">
+      <figure>
+        <div class="pic"><img src="/assets/img/phone-1100.webp" srcset="/assets/img/phone-700.webp 700w, /assets/img/phone-1100.webp 1100w" sizes="(min-width: 900px) 55vw, 92vw" width="1100" height="1024" loading="lazy" decoding="async" alt="A phone with its screen off, lying on pale stone in late sunlight"></div>
+      </figure>
+      <div>
+        <h3>Chinly</h3>
+        <p>An app for iPhone, published by Luba Media on the App Store.</p>
+      </div>
+    </article>
   </section>
 
-  <section id="apps">
-    <h2>Our apps</h2>
-    <div class="card">
-      <strong>Chinly</strong>
-      <p style="margin:4px 0 0">An app for iPhone, published by Luba Media on the App Store.</p>
+  <section class="wrap section company" id="company">
+    <div class="pic"><img src="/assets/img/facade-1024.webp" srcset="/assets/img/facade-640.webp 640w, /assets/img/facade-1024.webp 1024w" sizes="(min-width: 900px) 42vw, 92vw" width="1024" height="1330" loading="lazy" decoding="async" alt="Two balconies with dark blue shutters on a sunlit facade"></div>
+    <div>
+      <h2 class="h2">Based in Madrid, Spain</h2>
+      <h3>What we do</h3>
+      <p>We work in digital media and technology. We build and publish consumer apps.</p>
+      <h3>Your data</h3>
+      <p>This website uses no cookies and collects no personal data. Glorieta 1.0 works entirely on your phone, with no analytics and no tracking.</p>
+      <h3>Who is behind it</h3>
+      <p>LUBA MEDIA, S.L., a company registered in Spain. The full company details are in the <a href="#legal">legal notice</a>.</p>
     </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <dl>
-      <dt>Email</dt><dd><a href="mailto:info@luba.media">info@luba.media</a></dd>
-      <dt>Address</dt><dd>C/ Cuesta Blanca s/n, planta 3ª<br>28108 Alcobendas (Madrid), Spain</dd>
-    </dl>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="h2">Contact</h2>
+      <dl>
+        <div><dt>Email</dt><dd class="mail"><a href="mailto:info@luba.media">info@luba.media</a></dd></div>
+        <div><dt>Address</dt><dd>C/ Cuesta Blanca s/n, planta 3ª<br>28108 Alcobendas (Madrid), Spain</dd></div>
+      </dl>
+    </div>
   </section>
 
-  <section id="legal">
-    <h2>Legal notice · Aviso legal</h2>
-    <dl>
-      <dt>Company</dt><dd>LUBA MEDIA, S.L.</dd>
-      <dt>Tax ID (NIF)</dt><dd>B88492467</dd>
-      <dt>EU VAT</dt><dd>ESB88492467</dd>
-      <dt>Registered office</dt><dd>C/ Cuesta Blanca s/n, planta 3ª, 28108 Alcobendas (Madrid), España</dd>
-      <dt>Email</dt><dd><a href="mailto:info@luba.media">info@luba.media</a></dd>
-    </dl>
-    <p style="margin-top:16px">This website does not use cookies and does not collect personal data. If you write to us by email, we use your message only to reply to you. · Este sitio web no utiliza cookies ni recoge datos personales. Si nos escribe por correo electrónico, usaremos su mensaje solo para responderle.</p>
+  <section class="wrap legal" id="legal">
+    <h2>Legal notice · <span lang="es">Aviso legal</span></h2>
+    <div>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>LUBA MEDIA, S.L.</dd></div>
+        <div><dt>Tax ID (NIF)</dt><dd>B88492467</dd></div>
+        <div><dt>EU VAT</dt><dd>ESB88492467</dd></div>
+        <div><dt>Registered office</dt><dd>C/ Cuesta Blanca s/n, planta 3ª, 28108 Alcobendas (Madrid), España</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@luba.media">info@luba.media</a></dd></div>
+      </dl>
+      <p>This website does not use cookies and does not collect personal data. If you write to us by email, we use your message only to reply to you. · <span lang="es">Este sitio web no utiliza cookies ni recoge datos personales. Si nos escribe por correo electrónico, usaremos su mensaje solo para responderle.</span></p>
+    </div>
   </section>
 </main>
-<footer>
-  <div class="wrap">© 2026 LUBA MEDIA, S.L. · Madrid, Spain</div>
+<footer class="foot">
+  <div class="wrap"><picture><source srcset="/assets/logo-white.svg" media="(prefers-color-scheme: dark)"><img src="/assets/logo.svg" width="218" height="44" alt=""></picture><span>© 2026 LUBA MEDIA, S.L. · Madrid, Spain</span></div>
 </footer>
 </body>
 </html>
